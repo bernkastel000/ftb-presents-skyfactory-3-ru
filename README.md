@@ -43,8 +43,6 @@
 
 [![FTB Presents SkyFactory 3 - русский перевод · кадр 5](./05-01-menu.png)](./05-01-menu.png)
 
-[![FTB Presents SkyFactory 3 - русский перевод · кадр 6](./06-05-jei.png)](./06-05-jei.png)
-
 [![FTB Presents SkyFactory 3 - русский перевод · кадр 7](./07-gallery-wood-age.png)](./07-gallery-wood-age.png)
 
 [![FTB Presents SkyFactory 3 - русский перевод · кадр 8](./08-gallery-farming-age.png)](./08-gallery-farming-age.png)
